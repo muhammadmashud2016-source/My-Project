@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+numpy
+pandas
+python-dotenv
+requests
+sentence-transformers
+google-genai
