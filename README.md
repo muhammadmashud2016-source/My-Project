@@ -38,7 +38,6 @@ company-policy-qa-assistant/
 │   └── evaluate.py
 ├── policies/
 │   └── 10 policy Markdown files
-├── tests/
 ├── .env.example
 ├── .gitignore
 ├── README.md
@@ -57,8 +56,8 @@ company-policy-qa-assistant/
 ### Clone the repository
 
 ```bash
-git clone <https://github.com/muhammadmashud2016-source/My-Project.git>
-cd company-policy-qa-assistant
+git clone https://github.com/muhammadmashud2016-source/My-Project.git
+cd My-Project
 ```
 
 ### Create and activate a virtual environment
